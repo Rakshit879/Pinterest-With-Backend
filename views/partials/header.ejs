@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinterest Clone</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-gray-100">
+
+  <% if(nav===true){%>
+    <nav class="w-full bg-zinc-900 shadow-md px-6 py-3 flex justify-between items-center fixed top-0 left-0 z-50">
+      <!-- Left: Logo -->
+      <div class="text-2xl font-bold text-red-600 tracking-wide cursor-pointer">
+        Pinterest
+      </div>
+
+      <!-- Right: Menu -->
+      <div class="flex items-center gap-6">
+        <a href="/feed" class="text-white hover:text-red-600 font-medium transition">Feed</a>
+        <a href="/profile" class="text-white hover:text-red-600 font-medium transition">Profile</a>
+        <form action="/logout" method="get">
+          <button
+            class="px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-full text-sm font-semibold transition shadow-md">
+            Logout
+          </button>
+        </form>
+      </div>
+    </nav>
+  <% } %>
